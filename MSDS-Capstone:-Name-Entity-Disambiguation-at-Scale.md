@@ -39,8 +39,7 @@ Ask Sean on Slack
 ## PubMed/Medline
 * Baseline XML
 ftp://ftp.ncbi.nlm.nih.gov/pubmed/ 
-
-** Fields:
+Fields:  
 https://www.nlm.nih.gov/bsd/licensee/elements_alphabetical.html
 
 * Author-ity by Torvik VI, Smalheiser NR

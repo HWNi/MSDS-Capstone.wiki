@@ -38,7 +38,7 @@ Ask Sean on Slack
 
 ## PubMed/Medline
 * Baseline XML
-ftp://ftp.ncbi.nlm.nih.gov/pubmed/ 
+ftp://ftp.ncbi.nlm.nih.gov/pubmed/  
 Fields:  
 https://www.nlm.nih.gov/bsd/licensee/elements_alphabetical.html
 

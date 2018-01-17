@@ -37,7 +37,7 @@ http://arrowsmith.psych.uic.edu/arrowsmith_uic/tutorial/torvik_jasist_2005.pdf
 Ask Sean on Slack
 
 ## PubMed/Medline
+* Baseline XML
 ftp://ftp.ncbi.nlm.nih.gov/pubmed/ 
-
-
-# Pubmed/Medline 
+* Author-ity by Torvik VI, Smalheiser NR
+http://arrowsmith.psych.uic.edu/arrowsmith_uic/index.html

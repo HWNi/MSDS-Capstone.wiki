@@ -39,5 +39,9 @@ Ask Sean on Slack
 ## PubMed/Medline
 * Baseline XML
 ftp://ftp.ncbi.nlm.nih.gov/pubmed/ 
+
+** Fields:
+https://www.nlm.nih.gov/bsd/licensee/elements_alphabetical.html
+
 * Author-ity by Torvik VI, Smalheiser NR
 http://arrowsmith.psych.uic.edu/arrowsmith_uic/index.html
